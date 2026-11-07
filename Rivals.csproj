@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <ProjectGuid>{F8682408-96CA-4497-81EA-363D6F55E254}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>$(MSBuildProjectName)</RootNamespace>
+    <AssemblyName>$(MSBuildProjectName)</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <FileAlignment>512</FileAlignment>
+    <TargetFramework>net6.0</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <EnableDefaultItems>False</EnableDefaultItems>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Include="Buttons\BazookaBtn.cs" />
+    <Compile Include="Buttons\SniperBtn.cs" />
+    <Compile Include="Components\BazookaMissel.cs" />
+    <Compile Include="Components\PlayerHealth.cs" />
+    <Compile Include="Essential\RivalsAssets.cs" />
+    <Compile Include="Essential\RivalsMode.cs" />
+    <Compile Include="Essential\RivalsOptions.cs" />
+    <Compile Include="Essential\RivalsTeam.cs" />
+    <Compile Include="Essential\RivalsVictory.cs" />
+    <Compile Include="Networking\RpcDamagePlayer.cs" />
+    <Compile Include="Networking\RpcDamagePlayers.cs" />
+    <Compile Include="Networking\RpcSpawnBazookaProjectile.cs" />
+    <Compile Include="Networking\RpcUpdateGunEnabled.cs" />
+    <Compile Include="Networking\RpcUpdateGunRotation.cs" />
+    <Compile Include="RivalesPlugin.cs" />
+    <Compile Include="Roles\BazookaRole.cs" />
+    <Compile Include="Roles\GunHolder.cs" />
+    <Compile Include="Roles\SniperRole.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\sniperEffect.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\sniper.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\sniperBtn.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\explosionEffect.wav" />
+    <EmbeddedResource Include="Assets\explosion.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\bazookaProjectile.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\bazookaEffect.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\bazookaBtn.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\bazooka.png" />
+  </ItemGroup>
+  <ItemGroup>    
+	<PackageReference Include="BepInEx.Unity.IL2CPP" Version="6.0.0-be.735" Private="false" ExcludeAssets="runtime;native" />
+    <PackageReference Include="AmongUs.GameLibs.Steam" Version="2026.9.29" PrivateAssets="all" />
+    <PackageReference Include="BepInEx.IL2CPP.MSBuild" Version="2.1.0-rc.1" PrivateAssets="all" ExcludeAssets="runtime" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="FungleAPI">
+      <HintPath>Libs\FungleAPI.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>
